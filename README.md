@@ -33,7 +33,6 @@ LABTASK 1
 <p align="center">
   <b>PRECISION. PERFORMANCE. PROGRESS.</b>
   <br><br>
-  <i>Built with passion. Powered by Java. 🏎️</i>
 </p>
 
 
