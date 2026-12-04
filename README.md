@@ -1,6 +1,5 @@
 
 🏎️ HELLOO:)
-Mika's portfolio
 
 <p align="center">
   <img src="https://img.shields.io/badge/JAVA-DEVELOPER-orange?style=for-the-badge&logo=openjdk&logoColor=white">
