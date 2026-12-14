@@ -68,14 +68,8 @@ Every project represents another lap toward improvement.
 <tr>
 <td width="20%">
 
-### 🏁 01 — LABTASK
-
-*Matrix Operations*
-
-- 3×3 matrix
-- Row and column sums
-- Loops and user input
-- Repetition using do-while
+### 🏁 01 — LABTASK 1
+Matrix
 
 [![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](Java-Projects/LabTask.java)
 
@@ -84,14 +78,8 @@ Every project represents another lap toward improvement.
 </td>
 <td width="20%">
 
-### 🏁 02 — THREEDEE
-
-*3D Array Operations*
-
-- Three-dimensional arrays
-- Student grade management
-- Nested loops
-- Subject organization
+### 🏁 02 — LABTASK 2
+3d Array
 
 [![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](Java-Projects/Threedee.java)
 
@@ -100,32 +88,22 @@ Every project represents another lap toward improvement.
 </td>
 <td width="20%">
 
-### 🏁 03 — NEW PROJECT
-
-*Project Description*
-
-- Add project details
-- Add programming concepts
-- Add features and functions
+### 🏁 03 — LABTASK 3
+StudentGradeMan
 
 [![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](YOUR_PROJECT_3_LINK)
 
-[View Source Code →](YOUR_PROJECT_3_LINK)
+[View Source Code →](Java-Projects/StudentGrademan.java)
 
 </td>
 <td width="20%">
 
-### 🏁 04 — NEW PROJECT
-
-*Project Description*
-
-- Add project details
-- Add programming concepts
-- Add features and functions
+### 🏁 04 — LABTASK 4
+RecursionClass
 
 [![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](YOUR_PROJECT_4_LINK)
 
-[View Source Code →](YOUR_PROJECT_4_LINK)
+[View Source Code →](Java-Projects/RecursionClass.java/Package1.java/App.java)
 
 </td>
 </tr>
