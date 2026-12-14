@@ -1,108 +1,173 @@
-
-<!-- =============================== -->
-<!--       AUTOMOTIVE HEADER         -->
-<!-- =============================== -->
+<!-- ========== RACING HEADER ========== -->
 
 <div align="center">
 
 <img src="assets/porschebanner.jpg" width="100%" alt="Automotive banner"/>
 
-# 🏁 WELCOME
-
-### CARS | CODE | DRIVE
-
-*Building skills. Writing code. Chasing performance.*
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=3&section=header" width="100%"/>
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-![Status](https://img.shields.io/badge/STATUS-IN_PROGRESS-E63946?style=flat-square)
-![Portfolio](https://img.shields.io/badge/PORTFOLIO-DEVELOPER-555555?style=flat-square)
-
-</div>
+<a href="https://github.com/mikaelamon">
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=3000&pause=1000&color=E63946&center=true&vCenter=true&width=600&lines=PRECISION.+PERFORMANCE.+PROGRESS.;WELCOME+TO+MY+PROGRAMMING+GARAGE.;BUILDING+SKILLS+ONE+PROJECT+AT+A+TIME."/>
+</a>
 
 <br/>
 
-<!-- =============================== -->
-<!--           ABOUT ME              -->
-<!-- =============================== -->
+![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-## 🏎️ ABOUT THE DRIVER
+</div>
+
+---
+
+<!-- ========== ABOUT ME ========== -->
+
+<img align="right" width="150" src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" alt="Animation"/>
+
+## 🏎️ 01 / ABOUT THE DRIVER
 
 Hello! Welcome to Mikaela's garage.
 
-I'm a student developer currently learning Java programming and improving my problem-solving skills through hands-on projects, exercises, and programming activities.
+I'm a student developer currently learning Java programming and improving my problem-solving skills through hands-on projects and programming activities.
 
-This repository serves as my personal development portfolio, documenting my progress and everything I build along the way.
+I believe that programming, just like motorsport, requires patience, precision, discipline, and continuous improvement.
 
-- 💻 Currently learning **Java Programming**
-- 🔧 Developing programming exercises and projects
-- 📚 Continuously improving my coding skills
-- 🏁 Goal: Become a better and more efficient developer
+*CURRENT STATUS*
+- 🔧 Learning Java programming
+- 💻 Developing academic projects
+- 📚 Improving problem-solving skills
+- 🏁 Building my developer portfolio
 
-<br/>
-<br/>
+<br clear="right"/>
 
-<!-- =============================== -->
-<!--        PROJECT GARAGE           -->
-<!-- =============================== -->
+---
 
-## 🔧 PROJECT GARAGE
+<!-- ========== TECH STACK ========== -->
 
-*Every project is another step forward.*
-
-### 🏁 01 — LabTask
-
-**Java Matrix Operations**
-
-- 3x3 matrix implementation
-- Row and column calculations
-- User input and repetition using loops
-
-[![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](YOUR_LABTASK_REPOSITORY_URL)
-
-### 🏁 02 — Threedee
-
-**Java 3D Array Operations**
-
-- Three-dimensional arrays
-- Student grade organization
-- Nested loops and calculations
-
-[![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](YOUR_THREEDEE_REPOSITORY_URL)
-
-<br/>
-
-<!-- =============================== -->
-<!--        GITHUB STATISTICS        -->
-<!-- =============================== -->
-
-## 📊 PERFORMANCE STATISTICS
+## ⚙️ 02 / THE TECH GARAGE
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mikaelamon&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E63946&icon_color=E63946&text_color=FFFFFF&rank_icon=github" />
+### MY CURRENT TOOLS
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mikaelamon&layout=compact&hide_border=true&bg_color=0D1117&title_color=E63946&text_color=FFFFFF"/>
+<img src="https://skillicons.dev/icons?i=java,vscode,github,git&theme=dark" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=mikaelamon&theme=dark&hide_border=true&background=0D1117&ring=E63946&fire=E63946&currStreakLabel=E63946" width="100%"/>
+![Java](https://img.shields.io/badge/Java-Primary_Language-E63946?style=flat-square)
+![Git](https://img.shields.io/badge/Git-Version_Control-555555?style=flat-square)
+![VS Code](https://img.shields.io/badge/VS_Code-IDE-007ACC?style=flat-square)
 
 </div>
 
+---
+
+<!-- ========== PROJECT GARAGE ========== -->
+
+## 🔧 03 / THE PROJECT GARAGE
+
+Every project represents another lap toward improvement.
+
+<table>
+<tr>
+<td width="20%">
+
+### 🏁 01 — LABTASK
+
+*Matrix Operations*
+
+- 3×3 matrix
+- Row and column sums
+- Loops and user input
+- Repetition using do-while
+
+[![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](Java-Projects/LabTask.java)
+
+[View Source Code →](Java-Projects/LabTask.java)
+
+</td>
+<td width="20%">
+
+### 🏁 02 — THREEDEE
+
+*3D Array Operations*
+
+- Three-dimensional arrays
+- Student grade management
+- Nested loops
+- Subject organization
+
+[![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](Java-Projects/Threedee.java)
+
+[View Source Code →](Java-Projects/Threedee.java)
+
+</td>
+<td width="20%">
+
+### 🏁 03 — NEW PROJECT
+
+*Project Description*
+
+- Add project details
+- Add programming concepts
+- Add features and functions
+
+[![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](YOUR_PROJECT_3_LINK)
+
+[View Source Code →](YOUR_PROJECT_3_LINK)
+
+</td>
+<td width="20%">
+
+### 🏁 04 — NEW PROJECT
+
+*Project Description*
+
+- Add project details
+- Add programming concepts
+- Add features and functions
+
+[![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](YOUR_PROJECT_4_LINK)
+
+[View Source Code →](YOUR_PROJECT_4_LINK)
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ========== GITHUB ANALYTICS ========== -->
+
+## 📊 04 / PERFORMANCE ANALYTICS
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=100&section=footer"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mikaelamon&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E63946&icon_color=E63946&text_color=FFFFFF"/>
 
-### PRECISION. PERFORMANCE. PROGRESS.
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mikaelamon&layout=compact&hide_border=true&bg_color=0D1117&title_color=E63946&text_color=FFFFFF"/>
 
-*Built with passion, powered by curiosity.*
+<br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=mikaelamon&color=E63946&style=flat-square&label=PROFILE+VIEWS)
+<img src="https://streak-stats.demolab.com?user=mikaelamon&theme=dark&hide_border=true&background=0D1117&ring=E63946&fire=E63946&currStreakLabel=E63946" width="90%"/>
+
+</div>
+
+---
+
+<!-- ========== AUTOMOTIVE QUOTE ========== -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=3" width="100%"/>
+
+### 🏁 THE FINISH LINE IS NEVER THE END.
+
+"Great performance comes from continuous improvement."
+
+*PRECISION. PERFORMANCE. PROGRESS.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E63946,50:401010,100:090909&height=120&section=footer" width="100%"/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=mikaelamon&style=for-the-badge&color=E63946&label=GARAGE+VISITORS)
 
 </div>
 
