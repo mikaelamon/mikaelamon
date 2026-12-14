@@ -44,24 +44,6 @@ This repository serves as my personal development portfolio, documenting my prog
 - 🏁 Goal: Become a better and more efficient developer
 
 <br/>
-
-<!-- =============================== -->
-<!--         TECH STACK              -->
-<!-- =============================== -->
-
-## ⚙️ MY TECHNICAL GARAGE
-
-<div align="center">
-
-| Category | Technologies |
-|:---|:---|
-| Programming | Java |
-| Development Tools | VS Code |
-| Version Control | Git & GitHub |
-| Currently Learning | Object-Oriented Programming |
-
-</div>
-
 <br/>
 
 <!-- =============================== -->
