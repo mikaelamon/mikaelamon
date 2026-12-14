@@ -20,8 +20,6 @@
 
 <!-- ========== ABOUT ME ========== -->
 
-<img align="right" width="150" src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" alt="Animation"/>
-
 ## 🏎️ 01 / ABOUT THE DRIVER
 
 Hello! Welcome to Mikaela's garage.
