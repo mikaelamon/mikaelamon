@@ -5,11 +5,11 @@
 
 <div align="center">
 
-<img src="assets/" width="100%" alt="Automotive banner"/>
+<img src="assets/porschebanner.jpg" width="100%" alt="Automotive banner"/>
 
-# 🏁 MIKAELA MONJE
+# 🏁 WELCOME
 
-### JAVA DEVELOPER | STUDENT | AUTOMOTIVE ENTHUSIAST
+### CARS | CODE | DRIVE
 
 *Building skills. Writing code. Chasing performance.*
 
@@ -32,7 +32,7 @@
 
 ## 🏎️ ABOUT THE DRIVER
 
-Hello! Welcome to my programming garage.
+Hello! Welcome to Mikaela's garage.
 
 I'm a student developer currently learning Java programming and improving my problem-solving skills through hands-on projects, exercises, and programming activities.
 
@@ -111,40 +111,6 @@ This repository serves as my personal development portfolio, documenting my prog
 <img src="https://streak-stats.demolab.com?user=mikaelamon&theme=dark&hide_border=true&background=0D1117&ring=E63946&fire=E63946&currStreakLabel=E63946" width="100%"/>
 
 </div>
-
-<br/>
-
-<!-- =============================== -->
-<!--        TROPHY SECTION           -->
-<!-- =============================== -->
-
-## 🏆 ACHIEVEMENTS
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=mikaelamon&theme=darkhub&no-frame=true&no-bg=true&margin-w=10" width="100%"/>
-
-</div>
-
-<br/>
-
-<!-- =============================== -->
-<!--          ACTIVITY               -->
-<!-- =============================== -->
-
-## 📈 CONTRIBUTION TRACK
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mikaelamon&bg_color=0D1117&color=FFFFFF&line=E63946&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-
-</div>
-
-<br/>
-
-<!-- =============================== -->
-<!--             FOOTER              -->
-<!-- =============================== -->
 
 <div align="center">
 
