@@ -94,7 +94,7 @@ StudentGradeMan
 
 [![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](YOUR_PROJECT_3_LINK)
 
-[View Source Code →](Java-Projects/StudentGrademan.java)
+[View Source Code →](Java-Projects/StudentGradeMan.java)
 
 </td>
 <td width="20%">
