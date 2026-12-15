@@ -104,7 +104,9 @@ RecursionClass
 
 [![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](YOUR_PROJECT_4_LINK)
 
-[View Source Code →](Java-Projects/RecursionClass.java/Package1.java/App.java)
+[View Source Code →](Java-Projects/App.java)
+[View Source Code →](Java-Projects/Package1.java)
+[View Source Code →](Java-Projects/RecursionClass.java)
 
 </td>
 </tr>
